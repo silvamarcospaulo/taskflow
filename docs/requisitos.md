@@ -7,15 +7,15 @@
 **Prazo acadêmico:** 07/12/2026  
 **Status:** código MVP gerado. Backend com testes automatizados; frontend com validação sintática, build completo pendente da instalação de dependências Node.
 
-> **Origem e conformidade:** os requisitos acadêmicos foram extraídos da *Proposta do Projeto Integrador III-B* (PUC Goiás, 2026, páginas 3–5). Os detalhamentos técnicos, regras de negócio e critérios de aceite são decisões do projeto, não transcrições do enunciado. O cenário é **fictício/simulado**. O enunciado exige organização parceira **real** e registro da interação; essa exigência **não está atendida** no cenário aqui escolhido. Não apresentar entrevista, autorização ou parceria inexistente.
+> **Origem e conformidade:** os requisitos acadêmicos foram extraídos da *Proposta do Projeto Integrador III-B* (PUC Goiás, 2026, páginas 3–5). Os detalhamentos técnicos, regras de negócio e critérios de aceite são decisões do projeto, não transcrições do enunciado. A organização parceira é a **Vorix Agência**, representada pelo fundador Lucas Guandallini; a interação está registrada na seção 2.7 de `documentacao.md`.
 
 ## 1. Visão geral
 
-O TaskFlow é uma aplicação web para pequenas equipes organizarem projetos, responsáveis, atividades e prazos. O cenário simulado considera tarefas dispersas em mensagens e planilhas, dificultando a visualização do andamento e das entregas.
+O TaskFlow é uma aplicação web para pequenas equipes organizarem projetos, responsáveis, atividades e prazos. A necessidade foi identificada junto à Vorix Agência, agência de marketing que precisa controlar os projetos que atende e pediu a indicação de uma ferramenta Kanban para organizar esse trabalho.
 
 **Objetivo geral:** disponibilizar um sistema simples, com autenticação, gestão de projetos e membros, gestão de tarefas, quadro Kanban e calendário de vencimentos.
 
-**Público-alvo simulado:** equipes pequenas que necessitam acompanhar atividades internas. Esse público não representa uma organização efetivamente entrevistada.
+**Público-alvo:** a Vorix Agência e, de forma mais ampla, pequenas equipes e agências que necessitam acompanhar projetos, responsáveis e prazos.
 
 ## 2. Escopo e perfis
 
@@ -41,7 +41,7 @@ Não haverá perfis corporativos, hierarquia de cargos ou permissões granulares
 
 ### 2.3 Fora de escopo
 
-Assinaturas e pagamentos, multi-tenancy por organização, convites por e-mail, comentários, anexos, notificações, chat, aplicativo mobile, auditoria avançada, dashboards analíticos complexos e integrações externas com calendário (a última poderá ser revista se o professor exigir).
+Assinaturas e pagamentos, multi-tenancy por organização, convites por e-mail, comentários, anexos, notificações, chat, aplicativo mobile, auditoria avançada, dashboards analíticos complexos e integrações externas com calendário (a última poderá ser revista se o professor exigir). O **controle de leads**, também solicitado pela Vorix Agência, fica registrado como melhoria futura.
 
 ## 3. Requisitos funcionais (RF)
 
@@ -172,8 +172,8 @@ Não há metas numéricas de disponibilidade, concorrência ou tempo de resposta
 | Criação, atribuição, acompanhamento e conclusão de tarefas | RF08–RF12 | CA03 |
 | Quadro Kanban | RF13–RF14 | CA03 |
 | Integração com calendário | RF15 | CA04, com ressalva de interpretação |
-| Organização real e problema identificado | Não cumprido no cenário fictício | Pendência acadêmica |
-| Registro de interação com parceiro | Não cumprido no cenário fictício | Pendência acadêmica |
+| Organização real e problema identificado | Vorix Agência: controle de projetos e leads | `documentacao.md`, seções 2.1 e 2.2 |
+| Registro de interação com parceiro | Ligação com o fundador, outubro de 2026 | `documentacao.md`, seção 2.7 |
 | Planejamento, riscos, prazos e responsabilidades | GitHub Projects + documentação | Evidências de gestão |
 | Link de ferramenta de gestão | URL do quadro | Entregável acadêmico |
 | Projeto desenvolvido | Repositório Git acessível ao avaliador | Entregável acadêmico |
@@ -193,7 +193,7 @@ Não há metas numéricas de disponibilidade, concorrência ou tempo de resposta
 
 ### Pendências explícitas
 
-1. **Parceria extensionista real e interação registrada:** não atendidas por opção de usar um cenário simulado. Constituem risco de não conformidade com o enunciado.
+1. **Controle de leads:** solicitado pela Vorix Agência e fora do MVP; registrado como melhoria futura.
 2. **Calendário:** confirmar se visualização interna integrada basta ou se integração com calendário externo é obrigatória.
 3. **Evidências de gestão:** criar e manter quadro real no GitHub Projects; sua mera previsão neste documento não substitui o link e o histórico.
 

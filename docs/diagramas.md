@@ -459,4 +459,4 @@ flowchart TD
 - **Escopo funcional e regras:** `requisitos.md`.
 - **Arquitetura, estrutura de pastas e endpoints:** `documentacao.md`.
 - **Decisão de design:** modelos ORM anêmicos; serviços com regras e autorização; repositórios de persistência; API única com módulos internos.
-- **Ressalvas acadêmicas:** parceiro real e interação documentada não atendidos no cenário fictício; interpretação do calendário interno sujeita a confirmação docente.
+- **Ressalvas acadêmicas:** interpretação do calendário interno sujeita a confirmação docente; controle de leads solicitado pela Vorix Agência fica como melhoria futura.

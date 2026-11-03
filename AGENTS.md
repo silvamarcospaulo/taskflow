@@ -2,7 +2,7 @@
 
 ## Escopo
 
-Implementar o TaskFlow conforme `docs/requisitos.md`, `docs/documentacao.md` e `docs/diagramas.md`, distinguindo requisitos do enunciado de decisões internas. Não inventar parceria extensionista real nem evidências acadêmicas.
+Implementar o TaskFlow conforme `docs/requisitos.md`, `docs/documentacao.md` e `docs/diagramas.md`, distinguindo requisitos do enunciado de decisões internas. A organização parceira é a Vorix Agência; registrar somente informações efetivamente obtidas na interação e não inventar evidências acadêmicas.
 
 ## Arquitetura
 

@@ -3,7 +3,7 @@
 **Projeto Integrador III-B | PUC Goiás | ADS**  
 **Versão:** 1.1 — convenções de implementação | **Data:** 03/11/2026 | **Entrega:** 07/12/2026
 
-> **Estado do trabalho:** esta é a documentação-base do projeto **a desenvolver**, e não um relatório que comprova implementação ou testes já realizados. O contexto organizacional é **simulado**. O enunciado exige uma parceria real e evidência da interação, o que **ainda não está atendido**. Não inventar nomes de organizações parceiras, visitas ou entrevistas.
+> **Organização parceira:** Vorix Agência, representada por seu fundador, Lucas Guandallini. A necessidade que orienta o projeto foi levantada em conversa telefônica realizada em outubro de 2026, registrada na seção 2.7.
 
 ## 1. Resumo
 
@@ -13,13 +13,16 @@ O projeto será desenvolvido como um **monorepo**, composto por um frontend **Ne
 
 ## 2. Contextualização e justificativa
 
-### 2.1 Cenário simulado
+### 2.1 Organização parceira
 
-Uma equipe pequena organiza tarefas por mensagens, anotações e planilhas, sem local único para acompanhar responsáveis, prioridades e prazos. Esse contexto foi criado como **exemplo de uso**, sem levantamento de campo.
+A **Vorix Agência** é uma agência de marketing focada em estratégia, conteúdo e performance para acelerar os resultados de seus clientes. O interlocutor do projeto é **Lucas Guandallini**, fundador da agência.
 
-### 2.2 Problema proposto
+- Site: <https://vorix-agencia.vercel.app>
+- Instagram: [@vorixagencia](https://instagram.com/vorixagencia)
 
-A falta de centralização dificulta saber quais atividades existem, quem é responsável, quais estão em andamento e o que já foi concluído.
+### 2.2 Problema identificado
+
+Em conversa com o fundador, a agência relatou a necessidade de um sistema que permita **controlar os projetos que atende** e também **os leads** com que trabalha, e pediu a indicação de uma ferramenta no formato Kanban para organizar esse trabalho. Sem uma ferramenta própria para isso, fica difícil centralizar quais atividades existem em cada projeto, quem é responsável, o que está em andamento, o que já foi concluído e quais prazos se aproximam.
 
 ### 2.3 Solução proposta
 
@@ -40,13 +43,33 @@ Desenvolver uma aplicação web simples que organize e permita acompanhar ativid
 
 ### 2.6 Público beneficiado
 
-Equipes pequenas, em cenário **hipotético**. Não há, neste momento, organização real identificada como beneficiária.
+A Vorix Agência, como beneficiária direta, e, de forma mais ampla, pequenas equipes e agências que precisam acompanhar projetos, responsáveis e prazos sem depender de ferramentas pagas.
+
+### 2.7 Registro da interação com a organização parceira
+
+| Item | Registro |
+|---|---|
+| Organização | Vorix Agência |
+| Interlocutor | Lucas Guandallini, fundador |
+| Data | Outubro de 2026 |
+| Forma | Ligação telefônica |
+| Demanda apresentada | Sugestão de ferramenta Kanban para organizar o trabalho; necessidade de um sistema para controlar os projetos atendidos e os leads |
+| Encaminhamento imediato | Foi sugerido o Trello como solução já disponível para uso imediato |
+| Uso no projeto | A demanda orientou o escopo do TaskFlow: projetos com prazos e membros, tarefas com responsáveis, quadro Kanban e calendário de vencimentos |
+| Necessidade não atendida no MVP | Controle de leads, registrado como melhoria futura (seção 3) |
+| Autorização | O nome da organização e do fundador é citado com autorização |
+
+O TaskFlow foi desenvolvido como alternativa própria e gratuita para a parte da demanda relativa a projetos e tarefas.
 
 ## 3. Delimitação do MVP
 
 ### Incluído
 
 Autenticação, projetos, associação de membros já cadastrados, tarefas com responsável e prazo, Kanban e calendário interno integrado. Indicadores simples são opcionais.
+
+### Melhoria futura identificada com a parceira
+
+Controle de leads (cadastro de potenciais clientes e acompanhamento de etapas comerciais), solicitado pela Vorix Agência e mantido fora do MVP para preservar o prazo acadêmico.
 
 ### Não incluído
 
@@ -339,7 +362,7 @@ Planejamento incremental, com ciclos curtos: cada etapa precisa produzir uma par
 
 ### 12.3 Responsabilidades
 
-Se executado individualmente, o aluno responde pelo levantamento simulado, desenvolvimento, testes, gestão e documentação. Caso haja colaboradores, atualizar esta seção com nomes e atribuições reais. O enunciado permite grupos de até cinco alunos.
+Se executado individualmente, o aluno responde pelo levantamento junto à organização parceira, desenvolvimento, testes, gestão e documentação. Caso haja colaboradores, atualizar esta seção com nomes e atribuições reais. O enunciado permite grupos de até cinco alunos.
 
 ### 12.4 Registro de gestão (preencher durante o trabalho)
 
@@ -357,7 +380,7 @@ Se executado individualmente, o aluno responde pelo levantamento simulado, desen
 | Tempo insuficiente | Alto | Priorizar fluxo funcional completo e testes mínimos |
 | Erros de autorização entre projetos | Alto | Testar cenários de usuário membro/não membro |
 | Divergência na interpretação de calendário | Médio/alto | Confirmar expectativa da disciplina |
-| Ausência de parceiro real | Alto | **Pendência de conformidade acadêmica**; não simular evidências reais |
+| Demanda da parceira maior que o MVP (leads) | Médio | Priorizar projetos e tarefas; registrar controle de leads como melhoria futura |
 
 ## 13. Estratégia de testes e aceite
 
@@ -376,13 +399,13 @@ Se executado individualmente, o aluno responde pelo levantamento simulado, desen
 - Mudar status no Kanban e recarregar a tela, verificando persistência.
 - Conferir a data no calendário e validar restrições entre usuários.
 
-**Critério global de aceite:** demonstrar os cinco grupos de funcionalidades mínimos previstos na seção 2.3 do enunciado, com persistência real e documentação de como executar. Isso **não elimina** os requisitos extensionistas de parceiro real.
+**Critério global de aceite:** demonstrar os cinco grupos de funcionalidades mínimos previstos na seção 2.3 do enunciado, com persistência real e documentação de como executar.
 
 ## 14. Entregáveis acadêmicos e vídeo
 
 ### Documentos e acessos
 
-- Documento de contextualização/objetivos/público beneficiado (**simulado; pendência extensionista**).
+- Documento de contextualização/objetivos/público beneficiado, com a organização parceira Vorix Agência (seção 2).
 - Link efetivo para a ferramenta de gestão, incluindo prazos, responsabilidades, riscos e acompanhamento.
 - Projeto desenvolvido, preferencialmente em repositório remoto Git acessível ao avaliador.
 - Documentação final de metodologia, gestão e funcionalidades implementadas.
@@ -392,7 +415,7 @@ Se executado individualmente, o aluno responde pelo levantamento simulado, desen
 
 | Tempo aproximado | Conteúdo |
 |---|---|
-| 0:00–0:40 | Apresentar o problema **simulado** e o objetivo |
+| 0:00–0:40 | Apresentar a Vorix Agência, o problema identificado e o objetivo |
 | 0:40–1:15 | Mostrar o GitHub Projects e a gestão do desenvolvimento |
 | 1:15–2:05 | Demonstrar login, projetos, prazos e membros |
 | 2:05–3:25 | Criar, atribuir e mover tarefas no Kanban |
@@ -413,7 +436,7 @@ Se executado individualmente, o aluno responde pelo levantamento simulado, desen
 - [ ] Link do GitHub Projects incluído.
 - [ ] Documentação revisada para refletir o sistema realmente entregue.
 - [ ] Vídeo de ~5 minutos gravado.
-- [ ] Pendências de conformidade extensionista identificadas explicitamente.
+- [x] Organização parceira identificada e interação registrada.
 
 ## 16. Documentos relacionados e referência
 
@@ -424,4 +447,4 @@ Se executado individualmente, o aluno responde pelo levantamento simulado, desen
 
 ## 16. Estado da implementação (03/11/2026)
 
-O monorepo inclui API FastAPI, migração Alembic inicial, testes de integração de endpoints, frontend Next.js com componentes shadcn/ui versionados, autenticação, listagem/edição de projetos, membros, tarefas, Kanban e calendário. Os testes automatizados do backend passaram no ambiente de geração. Os arquivos TS/TSX passaram por análise sintática, mas o build/lint de Next.js não foi executado por indisponibilidade do registro de pacotes npm. A implantação, evidências de gestão e gravação do vídeo acadêmico continuam pendentes. O cenário simulado não substitui organização real.
+O monorepo inclui API FastAPI, migração Alembic inicial, testes de integração de endpoints, frontend Next.js com componentes shadcn/ui versionados, autenticação, listagem/edição de projetos, membros, tarefas, Kanban e calendário. Os testes automatizados do backend passaram no ambiente de geração. Os arquivos TS/TSX passaram por análise sintática, mas o build/lint de Next.js não foi executado por indisponibilidade do registro de pacotes npm. A implantação, evidências de gestão e gravação do vídeo acadêmico continuam pendentes.
