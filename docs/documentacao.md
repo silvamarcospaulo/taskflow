@@ -75,7 +75,7 @@ Controle de leads (cadastro de potenciais clientes e acompanhamento de etapas co
 
 Planos comerciais, cobrança, permissões avançadas, anexos, comentários, notificação por e-mail, notificações push, chat, integração com terceiros, aplicações móveis e microsserviços.
 
-**Observação de requisito:** a integração com calendário no enunciado não cita fornecedor externo. A solução proposta usa calendário **interno**, alimentado por tarefas/projetos persistidos, **pendente de confirmação com o professor**.
+**Observação de requisito:** a integração com calendário no enunciado não cita fornecedor externo. A solução usa calendário **interno**, alimentado por tarefas e projetos persistidos.
 
 ## 4. Tecnologias
 
@@ -366,10 +366,10 @@ Se executado individualmente, o aluno responde pelo levantamento junto à organi
 
 ### 12.4 Registro de gestão (preencher durante o trabalho)
 
-- **Repositório:** `[ADICIONAR URL]`
-- **GitHub Projects:** `[ADICIONAR URL]`
-- **Autor(es):** `[PREENCHER]`
-- **Registro de decisões:** issues, pull requests ou notas do projeto.
+- **Repositório:** <https://github.com/silvamarcospaulo/taskflow>
+- **GitHub Projects:** <https://github.com/users/silvamarcospaulo/projects/3>
+- **Autor:** Marcos Paulo Silva
+- **Registro de decisões:** issues do repositório, vinculadas ao quadro com status, etapa e prazo.
 - **Evidências:** capturas, histórico de commits, testes executados e demonstração.
 
 ### 12.5 Riscos
@@ -379,7 +379,6 @@ Se executado individualmente, o aluno responde pelo levantamento junto à organi
 | Escopo crescer além do MVP | Alto | Não iniciar funcionalidades fora dos RFs essenciais |
 | Tempo insuficiente | Alto | Priorizar fluxo funcional completo e testes mínimos |
 | Erros de autorização entre projetos | Alto | Testar cenários de usuário membro/não membro |
-| Divergência na interpretação de calendário | Médio/alto | Confirmar expectativa da disciplina |
 | Demanda da parceira maior que o MVP (leads) | Médio | Priorizar projetos e tarefas; registrar controle de leads como melhoria futura |
 
 ## 13. Estratégia de testes e aceite
@@ -433,7 +432,7 @@ Se executado individualmente, o aluno responde pelo levantamento junto à organi
 - [ ] Tarefas e Kanban funcionando.
 - [ ] Calendário integrado funcionando.
 - [ ] Testes essenciais executados e resultados registrados.
-- [ ] Link do GitHub Projects incluído.
+- [x] Link do GitHub Projects incluído.
 - [ ] Documentação revisada para refletir o sistema realmente entregue.
 - [ ] Vídeo de ~5 minutos gravado.
 - [x] Organização parceira identificada e interação registrada.

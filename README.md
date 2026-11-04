@@ -150,7 +150,7 @@ O projeto é preparado para execução local. Não use o segredo de exemplo em p
 
 ## Limitações e avaliação acadêmica
 
-O calendário é interno, integrado aos prazos persistidos; confirme com o professor se isso atende à expressão "integração com calendário". A organização parceira é a **Vorix Agência**, cujo fundador relatou a necessidade de controlar projetos e leads; a interação está registrada em [docs/documentacao.md](docs/documentacao.md). O controle de leads fica como melhoria futura.
+O calendário é interno, integrado aos prazos persistidos de projetos e tarefas. A organização parceira é a **Vorix Agência**, cujo fundador relatou a necessidade de controlar projetos e leads; a interação está registrada em [docs/documentacao.md](docs/documentacao.md). O controle de leads fica como melhoria futura.
 
 Os arquivos de gestão acadêmica e o vídeo demonstrativo precisam ser produzidos e entregues separadamente. Não há integração automática com GitHub Projects nesta versão.
 

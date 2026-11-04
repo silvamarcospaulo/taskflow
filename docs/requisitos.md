@@ -41,7 +41,7 @@ Não haverá perfis corporativos, hierarquia de cargos ou permissões granulares
 
 ### 2.3 Fora de escopo
 
-Assinaturas e pagamentos, multi-tenancy por organização, convites por e-mail, comentários, anexos, notificações, chat, aplicativo mobile, auditoria avançada, dashboards analíticos complexos e integrações externas com calendário (a última poderá ser revista se o professor exigir). O **controle de leads**, também solicitado pela Vorix Agência, fica registrado como melhoria futura.
+Assinaturas e pagamentos, multi-tenancy por organização, convites por e-mail, comentários, anexos, notificações, chat, aplicativo mobile, auditoria avançada, dashboards analíticos complexos e integrações externas com calendário. O **controle de leads**, também solicitado pela Vorix Agência, fica registrado como melhoria futura.
 
 ## 3. Requisitos funcionais (RF)
 
@@ -66,7 +66,7 @@ A coluna **Fonte** distingue o mínimo do enunciado de decisões que detalham a 
 | RF15 | Exibir prazos de tarefas e projetos no calendário | Alta | Enunciado: integração com calendário |
 | RF16 | Exibir resumo simples de atividades (totais por status) | Baixa | Complementar; somente se houver tempo |
 
-**Nota sobre RF15:** o enunciado diz «integração com calendário», sem nomear um provedor. O MVP assume um calendário **interno**, alimentado pelos prazos cadastrados. **É necessário confirmar** se o docente aceita esse entendimento ou requer integração externa.
+**Nota sobre RF15:** o enunciado diz «integração com calendário», sem nomear um provedor. O sistema adota um calendário **interno**, integrado aos prazos cadastrados de projetos e tarefas, o que possibilita o acompanhamento de prazos e entregas pedido no enunciado.
 
 ## 4. Regras de negócio (RN)
 
@@ -156,7 +156,6 @@ Não há metas numéricas de disponibilidade, concorrência ou tempo de resposta
 - Um projeto/tarefa com prazo definido aparece na data correspondente.
 - O calendário lê as mesmas informações persistidas das tarefas/projetos; não existe cadastro paralelo.
 - Usuário não vê eventos de projetos aos quais não pertence.
-- A interpretação de calendário **interno** permanece sujeita à validação docente.
 
 ### CA05 — Resumo (RF16, opcional)
 
@@ -171,7 +170,7 @@ Não há metas numéricas de disponibilidade, concorrência ou tempo de resposta
 | Projetos, prazos e membros | RF04–RF07 | CA02 |
 | Criação, atribuição, acompanhamento e conclusão de tarefas | RF08–RF12 | CA03 |
 | Quadro Kanban | RF13–RF14 | CA03 |
-| Integração com calendário | RF15 | CA04, com ressalva de interpretação |
+| Integração com calendário | RF15 | CA04 |
 | Organização real e problema identificado | Vorix Agência: controle de projetos e leads | `documentacao.md`, seções 2.1 e 2.2 |
 | Registro de interação com parceiro | Ligação com o fundador, outubro de 2026 | `documentacao.md`, seção 2.7 |
 | Planejamento, riscos, prazos e responsabilidades | GitHub Projects + documentação | Evidências de gestão |
@@ -194,7 +193,6 @@ Não há metas numéricas de disponibilidade, concorrência ou tempo de resposta
 ### Pendências explícitas
 
 1. **Controle de leads:** solicitado pela Vorix Agência e fora do MVP; registrado como melhoria futura.
-2. **Calendário:** confirmar se visualização interna integrada basta ou se integração com calendário externo é obrigatória.
-3. **Evidências de gestão:** criar e manter quadro real no GitHub Projects; sua mera previsão neste documento não substitui o link e o histórico.
+2. **Evidências de gestão:** manter atualizado o quadro do GitHub Projects (<https://github.com/users/silvamarcospaulo/projects/3>) até a entrega.
 
 **Referência principal:** PONTIFÍCIA UNIVERSIDADE CATÓLICA DE GOIÁS. *Proposta do Projeto Integrador III-B*. Goiânia, 2026, pp. 3–5. Material fornecido para a disciplina.
