@@ -1,0 +1,603 @@
+{
+  "consultado_em": "2026-12-08",
+  "fuso": "America/Sao_Paulo",
+  "fonte": "Conexão autenticada; consulta somente de leitura",
+  "issues": [
+    {
+      "id": 6194997454,
+      "url": "https://github.com/silvamarcospaulo/taskflow/issues/1",
+      "title": "Parceria e levantamento da necessidade com a Vorix Agência",
+      "issue_number": 1,
+      "body": "Registro da interação com a organização parceira.\n\n- **Organização:** Vorix Agência, agência de marketing focada em estratégia, conteúdo e performance\n- **Interlocutor:** Lucas Guandallini, fundador\n- **Data:** outubro de 2026\n- **Forma:** ligação telefônica\n\n**Demanda apresentada:** indicação de uma ferramenta Kanban para organizar o trabalho e necessidade de um sistema para controlar os projetos atendidos e os leads.\n\n**Encaminhamento:** sugerido o Trello como solução imediata; a demanda orientou o escopo do TaskFlow.\n\n- [x] Contato com o parceiro realizado\n- [x] Problema identificado\n- [x] Interação registrada em `docs/documentacao.md` (seção 2.7)",
+      "state": "closed",
+      "user": {
+        "login": "silvamarcospaulo",
+        "name": "silvamarcospaulo",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+        "id": 118779266
+      },
+      "assignees": [
+        {
+          "login": "silvamarcospaulo",
+          "name": "silvamarcospaulo",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+          "id": 118779266
+        }
+      ],
+      "labels": [
+        {
+          "name": "extensão",
+          "color": "0e8a16",
+          "description": "Interação com a organização parceira"
+        }
+      ],
+      "milestone": null,
+      "state_reason": "completed",
+      "comments": 0,
+      "created_at": "2026-11-04T02:22:56Z",
+      "updated_at": "2026-11-04T02:23:23Z",
+      "closed_at": "2026-11-04T02:23:23Z",
+      "display_url": "https://github.com/silvamarcospaulo/taskflow/issues/1",
+      "display_title": "Parceria e levantamento da necessidade com a Vorix Agência"
+    },
+    {
+      "id": 6195002563,
+      "url": "https://github.com/silvamarcospaulo/taskflow/issues/2",
+      "title": "Especificação de requisitos, regras de negócio e diagramas",
+      "issue_number": 2,
+      "body": "Definição do escopo do MVP a partir da demanda da Vorix Agência e do enunciado.\n\n- [x] Requisitos funcionais RF01–RF16 e não funcionais (`docs/requisitos.md`)\n- [x] Regras de negócio RN01–RN16\n- [x] Critérios de aceite CA01–CA05\n- [x] Diagramas de fluxo, sequência, classes, componentes e ER (`docs/diagramas.md`)\n- [x] Riscos e cronograma (`docs/documentacao.md`)",
+      "state": "closed",
+      "user": {
+        "login": "silvamarcospaulo",
+        "name": "silvamarcospaulo",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+        "id": 118779266
+      },
+      "assignees": [
+        {
+          "login": "silvamarcospaulo",
+          "name": "silvamarcospaulo",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+          "id": 118779266
+        }
+      ],
+      "labels": [
+        {
+          "name": "gestão",
+          "color": "5319e7",
+          "description": "Planejamento e acompanhamento do projeto"
+        },
+        {
+          "name": "documentação",
+          "color": "0075ca",
+          "description": "Documentos do projeto"
+        }
+      ],
+      "milestone": null,
+      "state_reason": "completed",
+      "comments": 0,
+      "created_at": "2026-11-04T02:23:25Z",
+      "updated_at": "2026-11-04T02:23:33Z",
+      "closed_at": "2026-11-04T02:23:33Z",
+      "display_url": "https://github.com/silvamarcospaulo/taskflow/issues/2",
+      "display_title": "Especificação de requisitos, regras de negócio e diagramas"
+    },
+    {
+      "id": 6195004258,
+      "url": "https://github.com/silvamarcospaulo/taskflow/issues/3",
+      "title": "Arquitetura do monorepo e repositório Git",
+      "issue_number": 3,
+      "body": "- [x] Monorepo com `apps/web` (Next.js) e `apps/api` (FastAPI)\n- [x] Monólito modular: Router → Service → Repository → Model\n- [x] SQLite com SQLAlchemy e migrações Alembic\n- [x] Repositório remoto no GitHub",
+      "state": "closed",
+      "user": {
+        "login": "silvamarcospaulo",
+        "name": "silvamarcospaulo",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+        "id": 118779266
+      },
+      "assignees": [
+        {
+          "login": "silvamarcospaulo",
+          "name": "silvamarcospaulo",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+          "id": 118779266
+        }
+      ],
+      "labels": [
+        {
+          "name": "infra",
+          "color": "c5def5",
+          "description": "Execução, Docker e repositório"
+        }
+      ],
+      "milestone": null,
+      "state_reason": "completed",
+      "comments": 0,
+      "created_at": "2026-11-04T02:23:35Z",
+      "updated_at": "2026-11-04T02:23:44Z",
+      "closed_at": "2026-11-04T02:23:44Z",
+      "display_url": "https://github.com/silvamarcospaulo/taskflow/issues/3",
+      "display_title": "Arquitetura do monorepo e repositório Git"
+    },
+    {
+      "id": 6195006027,
+      "url": "https://github.com/silvamarcospaulo/taskflow/issues/4",
+      "title": "Cadastro, autenticação e controle de acesso",
+      "issue_number": 4,
+      "body": "Requisitos RF01–RF03.\n\n- [x] Cadastro com nome, e-mail e senha (hash Argon2)\n- [x] Login com JWT em cookie HttpOnly\n- [x] Logout\n- [x] Rotas privadas exigem autenticação",
+      "state": "closed",
+      "user": {
+        "login": "silvamarcospaulo",
+        "name": "silvamarcospaulo",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+        "id": 118779266
+      },
+      "assignees": [
+        {
+          "login": "silvamarcospaulo",
+          "name": "silvamarcospaulo",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+          "id": 118779266
+        }
+      ],
+      "labels": [
+        {
+          "name": "backend",
+          "color": "1d76db",
+          "description": "API FastAPI"
+        },
+        {
+          "name": "frontend",
+          "color": "fbca04",
+          "description": "Aplicação Next.js"
+        }
+      ],
+      "milestone": null,
+      "state_reason": "completed",
+      "comments": 0,
+      "created_at": "2026-11-04T02:23:46Z",
+      "updated_at": "2026-11-04T02:23:53Z",
+      "closed_at": "2026-11-04T02:23:53Z",
+      "display_url": "https://github.com/silvamarcospaulo/taskflow/issues/4",
+      "display_title": "Cadastro, autenticação e controle de acesso"
+    },
+    {
+      "id": 6195007851,
+      "url": "https://github.com/silvamarcospaulo/taskflow/issues/5",
+      "title": "Projetos com prazos e atribuição de membros",
+      "issue_number": 5,
+      "body": "Requisitos RF04–RF07.\n\n- [x] Criar, listar e editar projetos com prazo\n- [x] Criador registrado automaticamente como membro\n- [x] Adicionar membros já cadastrados\n- [x] Apenas membros consultam; apenas o criador edita e gerencia membros",
+      "state": "closed",
+      "user": {
+        "login": "silvamarcospaulo",
+        "name": "silvamarcospaulo",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+        "id": 118779266
+      },
+      "assignees": [
+        {
+          "login": "silvamarcospaulo",
+          "name": "silvamarcospaulo",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+          "id": 118779266
+        }
+      ],
+      "labels": [
+        {
+          "name": "backend",
+          "color": "1d76db",
+          "description": "API FastAPI"
+        },
+        {
+          "name": "frontend",
+          "color": "fbca04",
+          "description": "Aplicação Next.js"
+        }
+      ],
+      "milestone": null,
+      "state_reason": "completed",
+      "comments": 0,
+      "created_at": "2026-11-04T02:23:56Z",
+      "updated_at": "2026-11-04T02:24:03Z",
+      "closed_at": "2026-11-04T02:24:03Z",
+      "display_url": "https://github.com/silvamarcospaulo/taskflow/issues/5",
+      "display_title": "Projetos com prazos e atribuição de membros"
+    },
+    {
+      "id": 6195009513,
+      "url": "https://github.com/silvamarcospaulo/taskflow/issues/6",
+      "title": "Tarefas e quadro Kanban",
+      "issue_number": 6,
+      "body": "Requisitos RF08–RF14.\n\n- [x] Criar, editar, listar e atribuir tarefas com prazo\n- [x] Responsável deve ser membro do projeto\n- [x] Quadro Kanban: A fazer, Em andamento e Concluído\n- [x] Mudança de status persistida",
+      "state": "closed",
+      "user": {
+        "login": "silvamarcospaulo",
+        "name": "silvamarcospaulo",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+        "id": 118779266
+      },
+      "assignees": [
+        {
+          "login": "silvamarcospaulo",
+          "name": "silvamarcospaulo",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+          "id": 118779266
+        }
+      ],
+      "labels": [
+        {
+          "name": "backend",
+          "color": "1d76db",
+          "description": "API FastAPI"
+        },
+        {
+          "name": "frontend",
+          "color": "fbca04",
+          "description": "Aplicação Next.js"
+        }
+      ],
+      "milestone": null,
+      "state_reason": "completed",
+      "comments": 0,
+      "created_at": "2026-11-04T02:24:05Z",
+      "updated_at": "2026-11-04T02:24:13Z",
+      "closed_at": "2026-11-04T02:24:13Z",
+      "display_url": "https://github.com/silvamarcospaulo/taskflow/issues/6",
+      "display_title": "Tarefas e quadro Kanban"
+    },
+    {
+      "id": 6195011255,
+      "url": "https://github.com/silvamarcospaulo/taskflow/issues/7",
+      "title": "Calendário de prazos de projetos e tarefas",
+      "issue_number": 7,
+      "body": "Requisito RF15.\n\n- [x] Calendário interno alimentado pelos prazos persistidos\n- [x] Exibe apenas projetos e tarefas acessíveis ao usuário",
+      "state": "closed",
+      "user": {
+        "login": "silvamarcospaulo",
+        "name": "silvamarcospaulo",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+        "id": 118779266
+      },
+      "assignees": [
+        {
+          "login": "silvamarcospaulo",
+          "name": "silvamarcospaulo",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+          "id": 118779266
+        }
+      ],
+      "labels": [
+        {
+          "name": "backend",
+          "color": "1d76db",
+          "description": "API FastAPI"
+        },
+        {
+          "name": "frontend",
+          "color": "fbca04",
+          "description": "Aplicação Next.js"
+        }
+      ],
+      "milestone": null,
+      "state_reason": "completed",
+      "comments": 0,
+      "created_at": "2026-11-04T02:24:15Z",
+      "updated_at": "2026-11-04T02:24:23Z",
+      "closed_at": "2026-11-04T02:24:23Z",
+      "display_url": "https://github.com/silvamarcospaulo/taskflow/issues/7",
+      "display_title": "Calendário de prazos de projetos e tarefas"
+    },
+    {
+      "id": 6195012845,
+      "url": "https://github.com/silvamarcospaulo/taskflow/issues/8",
+      "title": "Execução com Docker e instruções no README",
+      "issue_number": 8,
+      "body": "- [x] Dockerfile da API e do frontend\n- [x] `docker-compose.yml` com volume para o banco\n- [x] Seção \"Executar com Docker\" no README",
+      "state": "closed",
+      "user": {
+        "login": "silvamarcospaulo",
+        "name": "silvamarcospaulo",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+        "id": 118779266
+      },
+      "assignees": [
+        {
+          "login": "silvamarcospaulo",
+          "name": "silvamarcospaulo",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+          "id": 118779266
+        }
+      ],
+      "labels": [
+        {
+          "name": "infra",
+          "color": "c5def5",
+          "description": "Execução, Docker e repositório"
+        },
+        {
+          "name": "documentação",
+          "color": "0075ca",
+          "description": "Documentos do projeto"
+        }
+      ],
+      "milestone": null,
+      "state_reason": "completed",
+      "comments": 0,
+      "created_at": "2026-11-04T02:24:25Z",
+      "updated_at": "2026-11-04T02:24:32Z",
+      "closed_at": "2026-11-04T02:24:32Z",
+      "display_url": "https://github.com/silvamarcospaulo/taskflow/issues/8",
+      "display_title": "Execução com Docker e instruções no README"
+    },
+    {
+      "id": 6195014415,
+      "url": "https://github.com/silvamarcospaulo/taskflow/issues/9",
+      "title": "Testes automatizados da API e testes manuais da interface",
+      "issue_number": 9,
+      "body": "- [x] Testes automatizados de fluxos da API com pytest (5 testes passando)\n- [x] Teste manual dos fluxos de cadastro, projetos, membros, tarefas, Kanban e calendário",
+      "state": "closed",
+      "user": {
+        "login": "silvamarcospaulo",
+        "name": "silvamarcospaulo",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+        "id": 118779266
+      },
+      "assignees": [
+        {
+          "login": "silvamarcospaulo",
+          "name": "silvamarcospaulo",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+          "id": 118779266
+        }
+      ],
+      "labels": [
+        {
+          "name": "backend",
+          "color": "1d76db",
+          "description": "API FastAPI"
+        },
+        {
+          "name": "frontend",
+          "color": "fbca04",
+          "description": "Aplicação Next.js"
+        }
+      ],
+      "milestone": null,
+      "state_reason": "completed",
+      "comments": 0,
+      "created_at": "2026-11-04T02:24:34Z",
+      "updated_at": "2026-11-04T02:24:41Z",
+      "closed_at": "2026-11-04T02:24:41Z",
+      "display_url": "https://github.com/silvamarcospaulo/taskflow/issues/9",
+      "display_title": "Testes automatizados da API e testes manuais da interface"
+    },
+    {
+      "id": 6195016004,
+      "url": "https://github.com/silvamarcospaulo/taskflow/issues/10",
+      "title": "Corrigir a instalação local da API com pip",
+      "issue_number": 10,
+      "body": "O comando `pip install -e '.[test]'` do README falha porque o setuptools encontra os pacotes `app` e `alembic` no mesmo nível.\n\n- [ ] Definir explicitamente o pacote `app` no `pyproject.toml`\n- [ ] Validar a instalação local seguindo o README",
+      "state": "open",
+      "user": {
+        "login": "silvamarcospaulo",
+        "name": "silvamarcospaulo",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+        "id": 118779266
+      },
+      "assignees": [
+        {
+          "login": "silvamarcospaulo",
+          "name": "silvamarcospaulo",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+          "id": 118779266
+        }
+      ],
+      "labels": [
+        {
+          "name": "backend",
+          "color": "1d76db",
+          "description": "API FastAPI"
+        },
+        {
+          "name": "infra",
+          "color": "c5def5",
+          "description": "Execução, Docker e repositório"
+        }
+      ],
+      "milestone": null,
+      "state_reason": null,
+      "comments": 0,
+      "created_at": "2026-11-04T02:24:43Z",
+      "updated_at": "2026-11-04T02:24:43Z",
+      "closed_at": null,
+      "display_url": "https://github.com/silvamarcospaulo/taskflow/issues/10",
+      "display_title": "Corrigir a instalação local da API com pip"
+    },
+    {
+      "id": 6195017495,
+      "url": "https://github.com/silvamarcospaulo/taskflow/issues/11",
+      "title": "Documento final de entrega",
+      "issue_number": 11,
+      "body": "Arquivo exigido no item 2.4 do enunciado.\n\n- [ ] Contextualização extensionista (Vorix Agência)\n- [ ] Descrição da solução proposta\n- [ ] Metodologia de desenvolvimento\n- [ ] Gestão do projeto (link deste quadro)\n- [ ] Funcionalidades implementadas, com capturas de tela",
+      "state": "open",
+      "user": {
+        "login": "silvamarcospaulo",
+        "name": "silvamarcospaulo",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+        "id": 118779266
+      },
+      "assignees": [
+        {
+          "login": "silvamarcospaulo",
+          "name": "silvamarcospaulo",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+          "id": 118779266
+        }
+      ],
+      "labels": [
+        {
+          "name": "documentação",
+          "color": "0075ca",
+          "description": "Documentos do projeto"
+        }
+      ],
+      "milestone": null,
+      "state_reason": null,
+      "comments": 0,
+      "created_at": "2026-11-04T02:24:51Z",
+      "updated_at": "2026-11-04T02:24:51Z",
+      "closed_at": null,
+      "display_url": "https://github.com/silvamarcospaulo/taskflow/issues/11",
+      "display_title": "Documento final de entrega"
+    },
+    {
+      "id": 6195018784,
+      "url": "https://github.com/silvamarcospaulo/taskflow/issues/12",
+      "title": "Liberar acesso ao repositório para a avaliação",
+      "issue_number": 12,
+      "body": "- [ ] Conceder acesso ao avaliador ou tornar o repositório público\n- [ ] Incluir os links do repositório e deste quadro no documento final",
+      "state": "open",
+      "user": {
+        "login": "silvamarcospaulo",
+        "name": "silvamarcospaulo",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+        "id": 118779266
+      },
+      "assignees": [
+        {
+          "login": "silvamarcospaulo",
+          "name": "silvamarcospaulo",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+          "id": 118779266
+        }
+      ],
+      "labels": [
+        {
+          "name": "gestão",
+          "color": "5319e7",
+          "description": "Planejamento e acompanhamento do projeto"
+        }
+      ],
+      "milestone": null,
+      "state_reason": null,
+      "comments": 0,
+      "created_at": "2026-11-04T02:24:59Z",
+      "updated_at": "2026-11-04T02:24:59Z",
+      "closed_at": null,
+      "display_url": "https://github.com/silvamarcospaulo/taskflow/issues/12",
+      "display_title": "Liberar acesso ao repositório para a avaliação"
+    },
+    {
+      "id": 6195020313,
+      "url": "https://github.com/silvamarcospaulo/taskflow/issues/13",
+      "title": "Controle de leads",
+      "issue_number": 13,
+      "body": "Necessidade apresentada pela Vorix Agência e mantida fora do MVP.\n\n- [ ] Cadastro de potenciais clientes\n- [ ] Acompanhamento das etapas comerciais",
+      "state": "open",
+      "user": {
+        "login": "silvamarcospaulo",
+        "name": "silvamarcospaulo",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+        "id": 118779266
+      },
+      "assignees": [
+        {
+          "login": "silvamarcospaulo",
+          "name": "silvamarcospaulo",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+          "id": 118779266
+        }
+      ],
+      "labels": [
+        {
+          "name": "extensão",
+          "color": "0e8a16",
+          "description": "Interação com a organização parceira"
+        },
+        {
+          "name": "melhoria futura",
+          "color": "bfd4f2",
+          "description": "Fora do MVP"
+        }
+      ],
+      "milestone": null,
+      "state_reason": null,
+      "comments": 0,
+      "created_at": "2026-11-04T02:25:07Z",
+      "updated_at": "2026-11-04T02:25:07Z",
+      "closed_at": null,
+      "display_url": "https://github.com/silvamarcospaulo/taskflow/issues/13",
+      "display_title": "Controle de leads"
+    },
+    {
+      "id": 6195021518,
+      "url": "https://github.com/silvamarcospaulo/taskflow/issues/14",
+      "title": "Acompanhamento de riscos do projeto",
+      "issue_number": 14,
+      "body": "| Risco | Impacto | Mitigação |\n|---|---|---|\n| Escopo crescer além do MVP | Alto | Não iniciar funcionalidades fora dos requisitos essenciais |\n| Tempo insuficiente | Alto | Priorizar o fluxo funcional completo e testes mínimos |\n| Erros de autorização entre projetos | Alto | Testar cenários de membro e não membro |\n| Demanda da parceira maior que o MVP (leads) | Médio | Registrar controle de leads como melhoria futura |",
+      "state": "open",
+      "user": {
+        "login": "silvamarcospaulo",
+        "name": "silvamarcospaulo",
+        "email": null,
+        "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+        "id": 118779266
+      },
+      "assignees": [
+        {
+          "login": "silvamarcospaulo",
+          "name": "silvamarcospaulo",
+          "email": null,
+          "avatar_url": "https://avatars.githubusercontent.com/u/118779266?v=4",
+          "id": 118779266
+        }
+      ],
+      "labels": [
+        {
+          "name": "gestão",
+          "color": "5319e7",
+          "description": "Planejamento e acompanhamento do projeto"
+        },
+        {
+          "name": "risco",
+          "color": "b60205",
+          "description": "Riscos do projeto"
+        }
+      ],
+      "milestone": null,
+      "state_reason": null,
+      "comments": 0,
+      "created_at": "2026-11-04T02:25:14Z",
+      "updated_at": "2026-11-04T02:25:14Z",
+      "closed_at": null,
+      "display_url": "https://github.com/silvamarcospaulo/taskflow/issues/14",
+      "display_title": "Acompanhamento de riscos do projeto"
+    }
+  ]
+}

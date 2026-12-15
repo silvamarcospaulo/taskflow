@@ -148,15 +148,23 @@ taskflow/
 
 O projeto é preparado para execução local. Não use o segredo de exemplo em produção. Em produção use HTTPS, `COOKIE_SECURE=true`, configure `FRONTEND_ORIGIN` com a origem real e defina uma estratégia segura de domínio/cookies. A API valida a origem informada em operações mutáveis; a estratégia pode exigir ajustes adicionais para uma implantação externa, especialmente se frontend e backend estiverem em sites diferentes.
 
-## Limitações e avaliação acadêmica
+## Projeto acadêmico
 
-O calendário é interno, integrado aos prazos persistidos de projetos e tarefas. A organização parceira é a **Vorix Agência**, cujo fundador relatou a necessidade de controlar projetos e leads; a interação está registrada em [docs/documentacao.md](docs/documentacao.md). O controle de leads fica como melhoria futura.
+O TaskFlow foi desenvolvido para o Projeto Integrador III-B, a partir da necessidade de organização de projetos e tarefas da [Vorix Agência](https://vorixagencia.com.br/), representada por Lucas Guandallini.
 
-Os arquivos de gestão acadêmica e o vídeo demonstrativo precisam ser produzidos e entregues separadamente. Não há integração automática com GitHub Projects nesta versão.
+A [documentação de entrega](docs/documentacao.md) reúne contextualização, objetivos, desenvolvimento, funcionalidades e resultados dos testes. O [documento no Google Drive](https://docs.google.com/document/d/1l3kbaXQ__4HMPBmwvNH4GrPWQa2wwB2JS38GEZbJnLc/edit) contém o mesmo texto, com capa e formatação acadêmica.
+
+A execução com Docker, a compilação da interface com verificação TypeScript e os cinco testes automatizados foram verificados em 08/12/2026. Os detalhes estão no [registro técnico](docs/evidencias/2026-12-08/verificacao.md).
+
+Para a demonstração, prefira a execução com Docker descrita acima. A instalação alternativa com pip possui um registro de falha ainda aberto na atividade nº 10 e não foi revalidada nesta revisão.
 
 ## Documentação
 
 - [Requisitos](docs/requisitos.md)
-- [Documentação técnica](docs/documentacao.md)
+- [Documentação de entrega](docs/documentacao.md)
+- [Documento de entrega em PDF](output/pdf/TaskFlow-documentacao.pdf)
+- [Documentação técnica](docs/documentacao-tecnica.md)
 - [Diagramas Mermaid](docs/diagramas.md)
+- [Conferência das evidências de gestão](docs/gestao.md)
+- [Registro das verificações técnicas](docs/evidencias/2026-12-08/verificacao.md)
 - [Convenções de agentes](AGENTS.md)

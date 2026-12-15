@@ -1,449 +1,115 @@
-# TaskFlow — Documentação do Projeto
+# TaskFlow — Sistema Web de Gerenciamento de Projetos e Tarefas
 
-**Projeto Integrador III-B | PUC Goiás | ADS**  
-**Versão:** 1.1 — convenções de implementação | **Data:** 03/11/2026 | **Entrega:** 07/12/2026
+**Pontifícia Universidade Católica de Goiás**
 
-> **Organização parceira:** Vorix Agência, representada por seu fundador, Lucas Guandallini. A necessidade que orienta o projeto foi levantada em conversa telefônica realizada em outubro de 2026, registrada na seção 2.7.
+**Análise e Desenvolvimento de Sistemas — Projeto Integrador III-B**
 
-## 1. Resumo
+**Marcos Paulo Silva — Goiânia, 2026**
 
-O **TaskFlow** será um sistema web de gerenciamento de projetos e tarefas para equipes pequenas. O usuário poderá criar uma conta, organizar projetos com prazos e membros, atribuir tarefas, acompanhar o andamento em um quadro Kanban e visualizar vencimentos no calendário.
+## 1. CONTEXTUALIZAÇÃO DO PROJETO
 
-O projeto será desenvolvido como um **monorepo**, composto por um frontend **Next.js + TypeScript + shadcn/ui** e uma API **Python + FastAPI**. A API seguirá o padrão **monólito modular**, utilizando **SQLAlchemy + SQLite** para persistência. Os modelos serão **anêmicos**, enquanto as regras de negócio ficarão concentradas em classes de serviço.
+### 1.1 Organização parceira
 
-## 2. Contextualização e justificativa
+O projeto foi desenvolvido a partir de uma necessidade identificada junto à Vorix Agência, uma agência de marketing que atua com estratégia, conteúdo e performance. A organização apresenta seus serviços no site institucional https://vorixagencia.com.br/. O contato ocorreu com Lucas Guandallini, fundador da agência.
 
-### 2.1 Organização parceira
+A necessidade considerada neste trabalho foi organizar os projetos atendidos pela agência, acompanhar suas atividades e visualizar responsáveis e prazos. Esse contexto orientou o desenvolvimento do TaskFlow, um sistema web de gerenciamento de projetos e tarefas.
 
-A **Vorix Agência** é uma agência de marketing focada em estratégia, conteúdo e performance para acelerar os resultados de seus clientes. O interlocutor do projeto é **Lucas Guandallini**, fundador da agência.
+### 1.2 Problema identificado e contato com a organização
 
-- Site: <https://vorix-agencia.vercel.app>
-- Instagram: [@vorixagencia](https://instagram.com/vorixagencia)
+Em conversa telefônica realizada em outubro de 2026, o fundador relatou a necessidade de uma ferramenta no formato Kanban para organizar o trabalho. Na ocasião, foi sugerido o Trello como alternativa disponível para uso imediato. A demanda também serviu de referência para definir a solução desenvolvida neste projeto.
 
-### 2.2 Problema identificado
+O problema considerado foi a necessidade de centralizar as atividades dos projetos, identificar quem é responsável por cada tarefa, acompanhar o andamento do trabalho e consultar as datas de entrega.
 
-Em conversa com o fundador, a agência relatou a necessidade de um sistema que permita **controlar os projetos que atende** e também **os leads** com que trabalha, e pediu a indicação de uma ferramenta no formato Kanban para organizar esse trabalho. Sem uma ferramenta própria para isso, fica difícil centralizar quais atividades existem em cada projeto, quem é responsável, o que está em andamento, o que já foi concluído e quais prazos se aproximam.
+### 1.3 Público beneficiado
 
-### 2.3 Solução proposta
+A solução tem como público beneficiado a Vorix Agência e pequenas equipes que precisam organizar projetos, distribuir tarefas e acompanhar entregas. A contribuição esperada é facilitar o acesso às informações e a visualização do trabalho em andamento.
 
-Disponibilizar um sistema web com informações centralizadas por projeto, gerenciamento de membros, tarefas com status e prazos, visualização Kanban e calendário de entregas.
+## 2. OBJETIVOS E SOLUÇÃO DESENVOLVIDA
 
-### 2.4 Objetivo geral
+### 2.1 Objetivo geral
 
-Desenvolver uma aplicação web simples que organize e permita acompanhar atividades de projetos.
+Desenvolver um sistema web que permita organizar projetos, distribuir tarefas entre membros e acompanhar o andamento das atividades e seus prazos.
 
-### 2.5 Objetivos específicos
+### 2.2 Objetivos específicos
 
-- Permitir cadastro e acesso autenticado.
-- Organizar projetos, prazos e seus membros.
-- Criar, atribuir, acompanhar e concluir tarefas.
-- Apresentar atividades no quadro Kanban.
-- Visualizar prazos e entregas em calendário integrado.
-- Aplicar planejamento, acompanhamento e documentação de projeto de software.
+Permitir cadastro e acesso autenticado; organizar projetos com descrição, prazo e membros; criar tarefas e definir seus responsáveis; acompanhar as atividades em um quadro Kanban; visualizar prazos em calendário; e armazenar as informações para consultas e atualizações posteriores.
 
-### 2.6 Público beneficiado
+### 2.3 Solução desenvolvida
 
-A Vorix Agência, como beneficiária direta, e, de forma mais ampla, pequenas equipes e agências que precisam acompanhar projetos, responsáveis e prazos sem depender de ferramentas pagas.
+O TaskFlow reúne projetos, membros, tarefas e prazos em uma aplicação acessada pelo navegador. Cada projeto possui um quadro com as etapas A fazer, Em andamento e Concluído. As tarefas podem ser movimentadas entre essas etapas, permitindo acompanhar visualmente o trabalho. O calendário complementa essa organização ao apresentar as datas de entrega.
 
-### 2.7 Registro da interação com a organização parceira
+## 3. DESENVOLVIMENTO DO PROJETO
 
-| Item | Registro |
-|---|---|
-| Organização | Vorix Agência |
-| Interlocutor | Lucas Guandallini, fundador |
-| Data | Outubro de 2026 |
-| Forma | Ligação telefônica |
-| Demanda apresentada | Sugestão de ferramenta Kanban para organizar o trabalho; necessidade de um sistema para controlar os projetos atendidos e os leads |
-| Encaminhamento imediato | Foi sugerido o Trello como solução já disponível para uso imediato |
-| Uso no projeto | A demanda orientou o escopo do TaskFlow: projetos com prazos e membros, tarefas com responsáveis, quadro Kanban e calendário de vencimentos |
-| Necessidade não atendida no MVP | Controle de leads, registrado como melhoria futura (seção 3) |
-| Autorização | O nome da organização e do fundador é citado com autorização |
+### 3.1 Levantamento e definição do escopo
 
-O TaskFlow foi desenvolvido como alternativa própria e gratuita para a parte da demanda relativa a projetos e tarefas.
+O levantamento inicial considerou a conversa com a organização parceira e as funcionalidades estabelecidas no enunciado da disciplina. A partir dessas informações, foram definidos os requisitos, as regras de acesso e os principais fluxos do sistema. O escopo concentrou-se em autenticação, projetos, membros, tarefas, Kanban e calendário.
 
-## 3. Delimitação do MVP
+### 3.2 Organização do desenvolvimento
 
-### Incluído
+O trabalho foi organizado em etapas de definição dos requisitos, modelagem dos dados, implementação das funcionalidades, construção da interface e verificação técnica. O planejamento registrou prioridades, responsabilidades e riscos relacionados ao prazo, ao crescimento do escopo e às permissões de acesso.
 
-Autenticação, projetos, associação de membros já cadastrados, tarefas com responsável e prazo, Kanban e calendário interno integrado. Indicadores simples são opcionais.
+A implementação foi dividida por funcionalidades, mantendo a documentação de requisitos e os diagramas como apoio às decisões. As funcionalidades essenciais orientaram as prioridades, com atenção ao fluxo de criação de projetos, atribuição de tarefas e acompanhamento das entregas.
 
-### Melhoria futura identificada com a parceira
+### 3.3 Tecnologias utilizadas
 
-Controle de leads (cadastro de potenciais clientes e acompanhamento de etapas comerciais), solicitado pela Vorix Agência e mantido fora do MVP para preservar o prazo acadêmico.
+A interface foi construída com Next.js e TypeScript, utilizando Tailwind CSS e componentes shadcn/ui. O processamento das operações foi implementado em Python com FastAPI. Os dados são armazenados em SQLite, com SQLAlchemy para acesso ao banco e Alembic para controlar alterações em sua estrutura.
 
-### Não incluído
+A configuração com Docker Compose permite iniciar a interface e o serviço de dados em conjunto. As instruções de configuração estão no arquivo README.md que acompanha o projeto.
 
-Planos comerciais, cobrança, permissões avançadas, anexos, comentários, notificação por e-mail, notificações push, chat, integração com terceiros, aplicações móveis e microsserviços.
+### 3.4 Organização do sistema
 
-**Observação de requisito:** a integração com calendário no enunciado não cita fornecedor externo. A solução usa calendário **interno**, alimentado por tarefas e projetos persistidos.
+O sistema separa a apresentação das telas, as regras de funcionamento e o armazenamento dos dados. O navegador acessa a interface; a interface solicita operações ao serviço da aplicação; e esse serviço consulta ou atualiza o banco de dados.
 
-## 4. Tecnologias
+As verificações de permissão e as regras de negócio ficam nos serviços. As rotas recebem as solicitações, os repositórios consultam e persistem os registros, e os modelos descrevem os dados. Essa organização facilita a manutenção e permite testar operações de forma independente da interface.
 
-| Área | Escolha | Propósito |
-|---|---|---|
-| Frontend | Next.js (App Router) + TypeScript | Rotas, páginas, componentes e cliente HTTP |
-| Interface | shadcn/ui | Componentes acessíveis e consistentes, incorporados ao projeto |
-| Estilos | Tailwind CSS | Layout responsivo e personalização dos componentes |
-| Backend | Python + FastAPI | Endpoints REST e serviços |
-| Contratos | Pydantic | Schemas, validação estrutural e serialização |
-| ORM | SQLAlchemy | Mapeamento e acesso a dados |
-| Migrations | Alembic | Evolução do schema |
-| Banco | SQLite | Banco único e execução local simplificada |
-| Autenticação | JWT + hash de senha seguro | Controle de acesso |
-| Testes backend | pytest | Regras de serviço e endpoints |
-| Gestão | GitHub Projects | Backlog, andamento e evidências |
-| Versionamento | Git + GitHub | Código e histórico |
+## 4. FUNCIONALIDADES IMPLEMENTADAS
 
-## 5. Arquitetura e decisões técnicas
+### 4.1 Cadastro e autenticação
 
-### 5.1 Monorepo e monólito modular
+O usuário pode criar uma conta informando nome, e-mail e senha. A interface realiza a autenticação após o cadastro, permitindo o acesso às funcionalidades privadas. As senhas são armazenadas de forma protegida, e o usuário pode encerrar sua sessão.
 
-O repositório conterá duas aplicações: `apps/web` e `apps/api`. A API será **um único processo lógico**, com módulos de autenticação, usuários, projetos e tarefas, compartilhando o mesmo banco.
-
-- **Monorepo** é a organização do código, não sinônimo de monólito.
-- **Monólito modular** refere-se à API FastAPI: módulos no mesmo deploy e no mesmo banco.
-- A interface Next.js consome a API REST; não haverá um segundo conjunto de regras de negócio no frontend.
-
-### 5.2 Modelos anêmicos + serviços
-
-Essa é uma decisão explícita do projeto:
-
-1. **Models (SQLAlchemy):** representam dados, relações, constraints e mapeamento. Não contêm métodos com regras de negócio.
-2. **Schemas (Pydantic):** descrevem contratos HTTP e validam formato/tipos dos dados.
-3. **Repositories:** encapsulam operações de persistência e consultas; não decidem permissões ou política de negócio.
-4. **Services:** concentram casos de uso, regras de negócio, validações contextuais, autorização e coordenação dos repositórios.
-5. **Routers (FastAPI):** interpretam a requisição, obtêm a identidade autenticada, chamam serviços e retornam respostas HTTP.
-
-**Regra:** nenhuma operação de negócio será implementada dentro de uma entidade ORM. Exemplo: `TaskService.change_status()` valida acesso e status, altera os campos de `Task` e usa `TaskRepository` para salvar.
-
-### 5.3 Convenções obrigatórias de código
-
-**Interface:** utilizar **shadcn/ui** sobre Tailwind CSS. Os componentes adicionados pelo shadcn/ui ficam versionados em `apps/web/src/components/ui`; componentes de funcionalidades ficam em `features/` e os elementos reutilizáveis da aplicação, em `components/`. Usar os componentes oficiais sempre que atenderem à necessidade; customização apenas quando houver motivo funcional ou visual.
-
-**Código sem comentários:** não adicionar comentários de linha, de bloco, comentários de documentação nem docstrings explicativas em código Python, TypeScript, TSX ou configurações produzidas para o projeto. Explicações arquiteturais, decisões e instruções de execução devem ficar nos arquivos Markdown. Clareza deve vir de nomes, tipos e funções bem definidas.
-
-**Enums:** preferir enums tipados para valores de domínio com conjunto fechado, por exemplo `TaskStatus` (`TODO`, `IN_PROGRESS`, `DONE`) e, caso necessário no contrato do calendário, `CalendarEventType` (`PROJECT_DUE`, `TASK_DUE`). Compartilhar as mesmas representações textuais na API, banco e frontend. Em Python, utilizar `StrEnum` quando apropriado; em TypeScript, `enum` de strings.
-
-**Constantes:** substituir números ou strings mágicas com significado de negócio, segurança, configuração ou integração por constantes nomeadas. Usar escopo local para uso restrito, módulo para configurações compartilhadas e classe de constantes quando houver agrupamento semântico válido. **Não usar enum para reunir números arbitrários ou opções que não constituem um conjunto de estados semânticos.** Evitar abstrair literais triviais de controle de fluxo, como `0` em índice e `1` em incremento.
-
-**Responsabilidades e padrões:** routers enxutos, services com lógica e controle de autorização, repositories de persistência e models anêmicos. TypeScript com tipagem estrita; Python com type hints nos serviços, repositórios e contratos. Nada de regras de negócio duplicadas no frontend.
-
-Exemplo ilustrativo de enum do backend, sem comentários:
-
-```python
-from enum import StrEnum
-
-class TaskStatus(StrEnum):
-    TODO = "TODO"
-    IN_PROGRESS = "IN_PROGRESS"
-    DONE = "DONE"
-```
-
-Exemplo correspondente no frontend:
-
-```typescript
-export enum TaskStatus {
-  TODO = "TODO",
-  IN_PROGRESS = "IN_PROGRESS",
-  DONE = "DONE",
-}
-```
-
-Exemplo de constantes independentes de um enum:
-
-```python
-class PaginationConstants:
-    DEFAULT_PAGE_SIZE = 20
-    MAX_PAGE_SIZE = 100
-```
-
-### 5.4 Responsabilidades dos módulos
-
-| Módulo | Modelos ou responsabilidade | Serviços principais |
-|---|---|---|
-| `auth` | Sessões JWT, hash e validação de credenciais | `AuthService` |
-| `users` | `User` | `UserService` |
-| `projects` | `Project`, `ProjectMember` | `ProjectService` |
-| `tasks` | `Task` | `TaskService` |
-| `calendar` | Consulta e agregação de prazos, sem modelo próprio | `CalendarService` (leitura) |
-| `core` / `db` | Configuração, dependências e conexão | Infraestrutura compartilhada |
-
-O calendário tem um módulo leve de **consulta/agregação**, mas não exige um modelo ou tabela próprios: lê projetos e tarefas existentes. No frontend, é uma visualização das entregas.
-
-## 6. Estrutura do monorepo
-
-```text
-taskflow/
-├── apps/
-│   ├── web/
-│   │   ├── src/
-│   │   │   ├── app/
-│   │   │   │   ├── (public)/login/
-│   │   │   │   ├── (public)/register/
-│   │   │   │   └── (private)/
-│   │   │   │       ├── projects/
-│   │   │   │       └── calendar/
-│   │   │   ├── components/
-│   │   │   │   └── ui/
-│   │   │   ├── features/
-│   │   │   │   ├── auth/
-│   │   │   │   ├── projects/
-│   │   │   │   ├── tasks/
-│   │   │   │   └── calendar/
-│   │   │   └── lib/
-│   │   ├── components.json
-│   │   └── package.json
-│   └── api/
-│       ├── app/
-│       │   ├── main.py
-│       │   ├── core/
-│       │   ├── db/
-│       │   └── modules/
-│       │       ├── auth/
-│       │       │   ├── router.py
-│       │       │   ├── schemas.py
-│       │       │   └── service.py
-│       │       ├── users/
-│       │       │   ├── models.py
-│       │       │   ├── repository.py
-│       │       │   ├── schemas.py
-│       │       │   └── service.py
-│       │       ├── projects/
-│       │       │   ├── models.py
-│       │       │   ├── repository.py
-│       │       │   ├── schemas.py
-│       │       │   ├── service.py
-│       │       │   └── router.py
-│       │       ├── tasks/
-│       │       │   ├── models.py
-│       │       │   ├── repository.py
-│       │       │   ├── schemas.py
-│       │       │   ├── service.py
-│       │       │   └── router.py
-│       │       └── calendar/
-│       │           ├── router.py
-│       │           ├── schemas.py
-│       │           └── service.py
-│       ├── alembic/
-│       ├── tests/
-│       └── pyproject.toml
-├── AGENTS.md
-├── docs/
-│   ├── requisitos.md
-│   ├── documentacao.md
-│   └── diagramas.md
-├── .env.example
-├── .gitignore
-└── README.md
-```
-
-Essa árvore é **proposta**, podendo ser ajustada na implementação sem mudar a separação de responsabilidades.
-
-## 7. Modelo de dados
-
-| Entidade | Campos centrais | Observações |
-|---|---|---|
-| `User` | `id`, `name`, `email`, `password_hash`, `created_at` | E-mail único e normalizado |
-| `Project` | `id`, `name`, `description`, `due_date`, `created_by_id`, `created_at` | Criador obrigatório |
-| `ProjectMember` | `project_id`, `user_id` | Chave composta; relação N:N entre projeto e usuário |
-| `Task` | `id`, `project_id`, `assigned_to_id`, `title`, `description`, `due_date`, `status`, `created_at`, `updated_at` | Responsável opcional, status inicial `TODO` |
-
-- Chaves `id`: inteiros gerados pelo banco no MVP.
-- Datas de prazo: `DATE` (`YYYY-MM-DD`); timestamps técnicos em UTC.
-- `Project.due_date` e `Task.due_date` obrigatórios nesta primeira versão.
-- `Task.assigned_to_id` pode ser nulo enquanto não houver responsável.
-- Status persistido como string enumerada de `TaskStatus`: `TODO`, `IN_PROGRESS`, `DONE`; contratos TypeScript usam os mesmos valores.
-- Chaves estrangeiras e unicidade dos membros devem ser respeitadas no banco, com `PRAGMA foreign_keys=ON` no SQLite.
-
-As relações e classes estão representadas em `diagramas.md`.
-
-## 8. Regras principais e autorização
-
-- Ao criar projeto, cadastrar o criador também como membro.
-- Apenas membros consultam projetos, tarefas e eventos do calendário daquele projeto.
-- Apenas o criador edita o projeto e gerencia sua composição.
-- Um membro pode criar e editar tarefas do projeto.
-- O responsável atribuído deve ser membro do mesmo projeto.
-- O criador não pode ser removido dos membros.
-- A remoção de membro com tarefas atribuídas é rejeitada até ocorrer a desatribuição.
-- Mudar o status atualiza o único registro da tarefa; Kanban, listas e calendário refletem esse estado.
-
-**Local de aplicação:** serviços (`ProjectService` e `TaskService`), não modelos ORM nem componentes React.
-
-## 9. Contrato inicial da API
-
-Prefixo sugerido: `/api/v1`. Nomes e corpos serão refinados durante a implementação e publicados pelo OpenAPI (`/docs`).
-
-| Método | Rota | Ação | Autenticação |
-|---|---|---|---|
-| `POST` | `/auth/register` | Cadastrar usuário | Não |
-| `POST` | `/auth/login` | Criar sessão e emitir cookie | Não |
-| `POST` | `/auth/logout` | Remover cookie de sessão | Sim |
-| `GET` | `/auth/me` | Obter usuário autenticado | Sim |
-| `GET` | `/projects` | Listar projetos acessíveis | Sim |
-| `POST` | `/projects` | Criar projeto | Sim |
-| `GET` | `/projects/{project_id}` | Detalhar projeto autorizado | Sim |
-| `PATCH` | `/projects/{project_id}` | Editar projeto (criador) | Sim |
-| `GET` | `/projects/{project_id}/members` | Listar membros | Sim |
-| `POST` | `/projects/{project_id}/members` | Associar usuário cadastrado (criador) | Sim |
-| `DELETE` | `/projects/{project_id}/members/{user_id}` | Remover membro (criador, respeitando regras) | Sim |
-| `GET` | `/projects/{project_id}/tasks` | Listar tarefas do projeto | Sim |
-| `POST` | `/projects/{project_id}/tasks` | Criar tarefa | Sim |
-| `PATCH` | `/tasks/{task_id}` | Editar tarefa | Sim |
-| `PATCH` | `/tasks/{task_id}/status` | Alterar status | Sim |
-| `GET` | `/calendar?start=YYYY-MM-DD&end=YYYY-MM-DD` | Agregar prazos autorizados | Sim |
-
-**Prefixo:** cada rota da tabela deve ser lida como `/api/v1` + caminho apresentado.  
-**Formato:** JSON; autenticação por cookie; erros `400/401/403/404/409/422` conforme causa. Nunca retornar `password_hash`.
-
-### 9.1 Exemplo de entrada de tarefa
-
-```json
-{
-  "title": "Preparar apresentação",
-  "description": "Demonstrar o Kanban",
-  "due_date": "2026-11-30",
-  "assigned_to_id": 2
-}
-```
-
-O backend adiciona `project_id` a partir da rota, define `status=TODO` e valida associação do responsável ao projeto.
-
-## 10. Sessão, segurança e tratamento de erros
-
-- Senhas: armazenar apenas hashes adequados, preferencialmente Argon2.
-- Sessão: JWT assinado enviado via cookie `HttpOnly`, com expiração definida.
-- Cookie: `SameSite` apropriado; `Secure` em HTTPS/produção; aplicar proteção CSRF a rotas que alteram dados.
-- Autorização: verificar participação/criação do projeto no serviço, em toda operação sensível.
-- Validação: Pydantic para dados de entrada; serviços para regras contextuais.
-- Erros: mensagens claras, sem revelar se uma senha estava correta ou expor stack traces ao usuário.
-- Segredos: em variáveis de ambiente, nunca no repositório.
-
-### 10.1 Convenções de valores estáveis
-
-| Tipo de valor | Forma recomendada | Exemplo |
-|---|---|---|
-| Status de tarefa | Enum `TaskStatus` em Python e TypeScript | `TaskStatus.IN_PROGRESS` |
-| Tipo de evento de calendário | Enum `CalendarEventType` se o contrato diferenciar a origem | `CalendarEventType.TASK_DUE` |
-| Limite de consulta | Constante nomeada | `PaginationConstants.MAX_PAGE_SIZE` |
-| Nome de cookie e prefixo de rota | Constante no escopo do módulo de configuração | `SESSION_COOKIE_NAME`, `API_PREFIX` |
-| Texto apresentado ao usuário | Identificador centralizado ou recurso de interface, se reutilizado | `AUTH_ERROR_MESSAGE` |
-
-O número ou texto só precisa virar constante quando tiver significado fora da sintaxe básica, risco de divergência ou reutilização relevante. Esse critério evita tanto números mágicos quanto excesso de abstrações.
-
-## 11. Fluxos de interface
-
-1. **Cadastro/Login:** visitante cria conta ou se autentica.
-2. **Projetos:** usuário lista seus projetos e cria novo projeto com prazo.
-3. **Membros:** criador adiciona usuário já cadastrado via e-mail.
-4. **Tarefas:** membro cria tarefa, define responsável e prazo.
-5. **Kanban:** membro muda tarefa de coluna e salva o novo status.
-6. **Calendário:** usuário navega pelas datas e consulta entregas acessíveis.
-
-O documento `diagramas.md` contém fluxogramas, sequências, classes, componentes e entidade-relacionamento em Mermaid.
-
-## 12. Metodologia e gestão
-
-### 12.1 Abordagem
-
-Planejamento incremental, com ciclos curtos: cada etapa precisa produzir uma parte demonstrável. O GitHub Projects será utilizado para registrar atividades e evidenciar andamento.
-
-**Colunas sugeridas:** Backlog → A fazer → Em andamento → Em revisão → Concluído.
-
-### 12.2 Cronograma proposto
-
-| Janela | Resultado esperado |
-|---|---|
-| 03–08/11/2026 | Escopo, requisitos, diagramas, GitHub Projects, preparação do repositório |
-| 09–15/11/2026 | Monorepo, banco, autenticação e estrutura de serviços |
-| 16–22/11/2026 | Projetos, membros, tarefas e Kanban |
-| 23–30/11/2026 | Calendário, validações, testes, interface e README |
-| 01–07/12/2026 | Revisão, documentação final, vídeo e entrega |
-
-### 12.3 Responsabilidades
-
-Se executado individualmente, o aluno responde pelo levantamento junto à organização parceira, desenvolvimento, testes, gestão e documentação. Caso haja colaboradores, atualizar esta seção com nomes e atribuições reais. O enunciado permite grupos de até cinco alunos.
-
-### 12.4 Registro de gestão (preencher durante o trabalho)
-
-- **Repositório:** <https://github.com/silvamarcospaulo/taskflow>
-- **GitHub Projects:** <https://github.com/users/silvamarcospaulo/projects/3>
-- **Autor:** Marcos Paulo Silva
-- **Registro de decisões:** issues do repositório, vinculadas ao quadro com status, etapa e prazo.
-- **Evidências:** capturas, histórico de commits, testes executados e demonstração.
-
-### 12.5 Riscos
-
-| Risco | Impacto | Mitigação |
-|---|---|---|
-| Escopo crescer além do MVP | Alto | Não iniciar funcionalidades fora dos RFs essenciais |
-| Tempo insuficiente | Alto | Priorizar fluxo funcional completo e testes mínimos |
-| Erros de autorização entre projetos | Alto | Testar cenários de usuário membro/não membro |
-| Demanda da parceira maior que o MVP (leads) | Médio | Priorizar projetos e tarefas; registrar controle de leads como melhoria futura |
-
-## 13. Estratégia de testes e aceite
-
-### Backend automatizado
-
-- `AuthService`: cadastro, duplicidade de e-mail, login correto/incorreto.
-- `ProjectService`: criação com associação do criador, visibilidade apenas para membros, alteração apenas pelo criador.
-- `TaskService`: criação, responsável fora do projeto rejeitado, alteração de status, acesso negado a não membro.
-- API: respostas de autenticação, validação e autorização; consistência das listagens e calendário.
-
-### Frontend (fluxo manual)
-
-- Registrar-se e entrar.
-- Criar projeto e incluir membro previamente cadastrado.
-- Criar tarefa e atribuir membro.
-- Mudar status no Kanban e recarregar a tela, verificando persistência.
-- Conferir a data no calendário e validar restrições entre usuários.
-
-**Critério global de aceite:** demonstrar os cinco grupos de funcionalidades mínimos previstos na seção 2.3 do enunciado, com persistência real e documentação de como executar.
-
-## 14. Entregáveis acadêmicos e vídeo
-
-### Documentos e acessos
-
-- Documento de contextualização/objetivos/público beneficiado, com a organização parceira Vorix Agência (seção 2).
-- Link efetivo para a ferramenta de gestão, incluindo prazos, responsabilidades, riscos e acompanhamento.
-- Projeto desenvolvido, preferencialmente em repositório remoto Git acessível ao avaliador.
-- Documentação final de metodologia, gestão e funcionalidades implementadas.
-- Vídeo gravado de aproximadamente 5 minutos.
-
-### Roteiro sugerido do vídeo (aprox. 5 min)
-
-| Tempo aproximado | Conteúdo |
-|---|---|
-| 0:00–0:40 | Apresentar a Vorix Agência, o problema identificado e o objetivo |
-| 0:40–1:15 | Mostrar o GitHub Projects e a gestão do desenvolvimento |
-| 1:15–2:05 | Demonstrar login, projetos, prazos e membros |
-| 2:05–3:25 | Criar, atribuir e mover tarefas no Kanban |
-| 3:25–4:05 | Mostrar o calendário integrado |
-| 4:05–5:00 | Explicar dificuldades, limitações e melhorias futuras |
-
-## 15. Checklist de conclusão
-
-- [ ] Componentes de UI principais usando shadcn/ui, com Tailwind CSS.
-- [ ] Revisão sem comentários em código, com enums e constantes nomeadas onde fizer sentido.
-- [ ] Repositório inicializado e README reprodutível.
-- [ ] Banco e migrações aplicáveis localmente.
-- [ ] Login/cadastro e autorização funcionando.
-- [ ] Projetos com prazo e membros funcionando.
-- [ ] Tarefas e Kanban funcionando.
-- [ ] Calendário integrado funcionando.
-- [ ] Testes essenciais executados e resultados registrados.
-- [x] Link do GitHub Projects incluído.
-- [ ] Documentação revisada para refletir o sistema realmente entregue.
-- [ ] Vídeo de ~5 minutos gravado.
-- [x] Organização parceira identificada e interação registrada.
-
-## 16. Documentos relacionados e referência
-
-- `requisitos.md` — requisitos, regras, critérios de aceite e rastreabilidade.
-- `diagramas.md` — fluxogramas, diagramas de sequência, classes, componentes e ER.
-- PUC Goiás. *Proposta do Projeto Integrador III-B*. Goiânia, 2026. Documento da disciplina, pp. 3–5.
-
-
-## 16. Estado da implementação (03/11/2026)
-
-O monorepo inclui API FastAPI, migração Alembic inicial, testes de integração de endpoints, frontend Next.js com componentes shadcn/ui versionados, autenticação, listagem/edição de projetos, membros, tarefas, Kanban e calendário. Os testes automatizados do backend passaram no ambiente de geração. Os arquivos TS/TSX passaram por análise sintática, mas o build/lint de Next.js não foi executado por indisponibilidade do registro de pacotes npm. A implantação, evidências de gestão e gravação do vídeo acadêmico continuam pendentes.
+### 4.2 Projetos e membros
+
+O usuário pode criar projetos com nome, descrição e prazo. O criador é associado automaticamente como membro e pode incluir outros usuários cadastrados. Somente os membros consultam o projeto. A edição das informações e o gerenciamento dos participantes ficam sob responsabilidade do criador.
+
+### 4.3 Tarefas e responsáveis
+
+Dentro de um projeto, os membros podem criar tarefas com título, descrição e prazo. Cada tarefa pode receber um responsável pertencente ao mesmo projeto. As informações podem ser atualizadas conforme o trabalho avança, mantendo o acompanhamento centralizado.
+
+### 4.4 Quadro Kanban
+
+O quadro organiza as tarefas nas colunas A fazer, Em andamento e Concluído. O usuário pode alterar a etapa selecionando o status ou arrastando o cartão para outra coluna. A mudança é armazenada no registro da tarefa e permanece disponível nos próximos acessos.
+
+### 4.5 Calendário de entregas
+
+O calendário apresenta os prazos dos projetos e das tarefas em uma visualização mensal. As datas são obtidas dos próprios registros do sistema, permitindo acompanhar as entregas sem cadastrar novamente as mesmas informações. Cada usuário visualiza os eventos dos projetos aos quais tem acesso.
+
+## 5. TESTES E RESULTADOS
+
+Na verificação técnica de 08/12/2026, foram executados cinco testes automatizados, todos aprovados. Eles verificaram os principais fluxos de cadastro, autenticação, projetos, membros, tarefas e calendário.
+
+Os cenários incluíram acesso restrito, rejeição de consulta a projeto por usuário que não participa dele, atribuição de tarefa somente a membro do projeto, alteração de status, encerramento de sessão e rejeição de alteração com origem externa.
+
+A compilação da interface foi concluída com sucesso, incluindo a verificação TypeScript, e os serviços foram iniciados com Docker. A página de acesso e a verificação de disponibilidade do serviço de dados responderam corretamente. Esses resultados registram as operações técnicas verificadas e os controles de acesso testados.
+
+## 6. ACESSO AO PROJETO
+
+Os arquivos do TaskFlow estão disponíveis em https://github.com/silvamarcospaulo/taskflow. O arquivo README.md apresenta os pré-requisitos e as instruções de configuração e execução.
+
+Para executar com Docker, é necessário configurar o arquivo .env a partir do exemplo fornecido, definir um segredo próprio para a sessão e executar docker compose up --build na pasta do projeto. Com os serviços iniciados, a interface é acessada em http://localhost:3000.
+
+O fluxo de demonstração compreende criar uma conta, cadastrar um projeto com prazo, incluir um membro, criar uma tarefa com responsável e data, movimentá-la no Kanban e consultar as entregas no calendário.
+
+## 7. CONSIDERAÇÕES FINAIS
+
+O TaskFlow transforma a necessidade levantada junto à Vorix Agência em uma solução funcional para organizar projetos e tarefas. O desenvolvimento permitiu aplicar conhecimentos de levantamento de requisitos, modelagem de dados, construção de interfaces, autenticação e testes.
+
+Um dos principais cuidados foi manter as permissões coerentes entre projetos, membros e tarefas. A instalação das dependências e a preparação conjunta da interface e do serviço de dados também exigiram atenção para viabilizar a execução local.
+
+A contribuição esperada é facilitar a visualização das atividades, dos responsáveis e das entregas. Como continuidade, a solução pode ser aprimorada a partir da avaliação dos usuários, com refinamentos de usabilidade e ampliação dos cenários de teste.
+
+## 8. REFERÊNCIAS
+
+PONTIFÍCIA UNIVERSIDADE CATÓLICA DE GOIÁS. Proposta do Projeto Integrador III-B. Goiânia, 2026. Material disponibilizado pela disciplina.
+
+VORIX AGÊNCIA. Site institucional. Disponível em: https://vorixagencia.com.br/. Acesso em: 14 dez. 2026.

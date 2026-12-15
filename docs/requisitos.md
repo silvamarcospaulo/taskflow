@@ -1,13 +1,13 @@
 # TaskFlow — Especificação de Requisitos
 
-**Projeto:** Sistema Web de Gerenciamento de Projetos e Tarefas  
-**Disciplina:** Projeto Integrador III-B — Análise e Desenvolvimento de Sistemas — PUC Goiás  
-**Versão:** 1.1 (convenções de implementação)  
-**Data:** 03/11/2026  
-**Prazo acadêmico:** 07/12/2026  
-**Status:** código MVP gerado. Backend com testes automatizados; frontend com validação sintática, build completo pendente da instalação de dependências Node.
+**Projeto:** Sistema Web de Gerenciamento de Projetos e Tarefas
+**Disciplina:** Projeto Integrador III-B — Análise e Desenvolvimento de Sistemas — PUC Goiás
+**Versão:** 1.2 (revisão da implementação e da gestão)
+**Data da revisão:** 14/12/2026
+**Prazo acadêmico:** 07/12/2026
+**Status:** funcionalidades mínimas implementadas; execução com Docker, compilação Next.js com verificação TypeScript e cinco testes automatizados de endpoints concluídos na verificação de 08/12/2026. Lint e conferência manual completa da interface não foram executados nesta revisão. Documento de entrega consolidado em 14/12/2026 e evidências de gestão consultadas em 08/12/2026; vídeo e acesso do avaliador ainda não comprovados.
 
-> **Origem e conformidade:** os requisitos acadêmicos foram extraídos da *Proposta do Projeto Integrador III-B* (PUC Goiás, 2026, páginas 3–5). Os detalhamentos técnicos, regras de negócio e critérios de aceite são decisões do projeto, não transcrições do enunciado. A organização parceira é a **Vorix Agência**, representada pelo fundador Lucas Guandallini; a interação está registrada na seção 2.7 de `documentacao.md`.
+> **Origem e conformidade:** os requisitos acadêmicos foram extraídos da *Proposta do Projeto Integrador III-B* (PUC Goiás, 2026, páginas 3–5). Os detalhamentos técnicos, regras de negócio e critérios de aceite são decisões do projeto, não transcrições do enunciado. A organização parceira é a **Vorix Agência**, representada pelo fundador Lucas Guandallini; a interação está registrada na seção 2.7 de `documentacao-tecnica.md`.
 
 ## 1. Visão geral
 
@@ -171,8 +171,8 @@ Não há metas numéricas de disponibilidade, concorrência ou tempo de resposta
 | Criação, atribuição, acompanhamento e conclusão de tarefas | RF08–RF12 | CA03 |
 | Quadro Kanban | RF13–RF14 | CA03 |
 | Integração com calendário | RF15 | CA04 |
-| Organização real e problema identificado | Vorix Agência: controle de projetos e leads | `documentacao.md`, seções 2.1 e 2.2 |
-| Registro de interação com parceiro | Ligação com o fundador, outubro de 2026 | `documentacao.md`, seção 2.7 |
+| Organização real e problema identificado | Vorix Agência: controle de projetos e leads | `documentacao-tecnica.md`, seções 2.1 e 2.2 |
+| Registro de interação com parceiro | Ligação com o fundador, outubro de 2026 | `documentacao-tecnica.md`, seção 2.7 |
 | Planejamento, riscos, prazos e responsabilidades | GitHub Projects + documentação | Evidências de gestão |
 | Link de ferramenta de gestão | URL do quadro | Entregável acadêmico |
 | Projeto desenvolvido | Repositório Git acessível ao avaliador | Entregável acadêmico |
@@ -183,16 +183,20 @@ Não há metas numéricas de disponibilidade, concorrência ou tempo de resposta
 
 ### Artefatos a entregar
 
-- [ ] Documento de contextualização, problema, objetivos e beneficiários.
-- [ ] Evidência do planejamento e link para o GitHub Projects (ou ferramenta equivalente).
-- [ ] Protótipo navegável ou sistema web demonstrável com todas as funções mínimas.
+- [x] Contextualização, problema, objetivos e beneficiários registrados em `documentacao.md`.
+- [x] Quadro consultado, planejamento e evidências de gestão registrados em `gestao.md`, com limitações explícitas.
+- [x] Sistema com as funções mínimas implementadas e execução Docker verificada.
+- [ ] Conferência manual completa das funções mínimas no navegador nesta revisão.
 - [ ] Repositório Git acessível à avaliação, preferencialmente GitHub/GitLab.
-- [ ] Documentação final: metodologia, gestão, arquitetura, funcionalidades implementadas e desafios.
+- [x] Documentação revisada: metodologia, gestão, arquitetura, funcionalidades implementadas, desafios e limites de verificação.
 - [ ] Gravação de aproximadamente 5 minutos demonstrando a solução, a necessidade atendida, desafios e possíveis melhorias.
 
 ### Pendências explícitas
 
 1. **Controle de leads:** solicitado pela Vorix Agência e fora do MVP; registrado como melhoria futura.
-2. **Evidências de gestão:** manter atualizado o quadro do GitHub Projects (<https://github.com/users/silvamarcospaulo/projects/3>) até a entrega.
+2. **Gestão:** a consulta de 08/12/2026 confirmou 14 atividades com responsável, etapa e status. Os dados e as inconsistências estão em [gestao.md](gestao.md); não foram alterados registros históricos nem permissões.
+3. **Acesso para avaliação:** quadro e arquivos compartilhados privados; acesso do avaliador não confirmado.
+4. **Verificação visual e vídeo:** concluir a conferência manual no navegador, produzir capturas e gravar o vídeo.
+5. **Instalação alternativa:** atividade nº 10 permanece aberta; a execução Docker verificada não comprova resolução da instalação sem Docker.
 
 **Referência principal:** PONTIFÍCIA UNIVERSIDADE CATÓLICA DE GOIÁS. *Proposta do Projeto Integrador III-B*. Goiânia, 2026, pp. 3–5. Material fornecido para a disciplina.

@@ -1,10 +1,10 @@
 # TaskFlow — Diagramas (Mermaid)
 
-**Versão:** 1.1 (convenções de implementação)  
-**Arquitetura:** monorepo Next.js + shadcn/ui + FastAPI; backend monolítico modular; modelos anêmicos e serviços com regras de negócio.  
-**Status:** diagramas propostos, não documentação de implementação já concluída.
+**Versão:** 1.2 (revisão documental em 08/12/2026)
+**Arquitetura:** monorepo Next.js + shadcn/ui + FastAPI; backend monolítico modular; modelos anêmicos e serviços com regras de negócio.
+**Status:** visão conceitual da arquitetura e dos fluxos implementados. Nomes de métodos nos diagramas são ilustrativos; os contratos efetivos estão em `documentacao-tecnica.md` e na documentação interativa do serviço.
 
-> Os diagramas abaixo representam o sistema planejado. Para visualizá-los, utilize um renderizador Markdown com suporte a Mermaid, como a visualização do GitHub.
+> Os diagramas abaixo representam a organização conceitual do TaskFlow. Não constituem evidência de execução de testes ou de validação pela organização parceira. Para visualizá-los, utilize um renderizador Markdown com suporte a Mermaid, como a visualização do GitHub.
 
 ## 1. Contexto e arquitetura da solução
 
@@ -457,6 +457,6 @@ flowchart TD
 
 - **Requisitos acadêmicos:** PUC Goiás, *Proposta do Projeto Integrador III-B*, 2026, pp. 3–5.
 - **Escopo funcional e regras:** `requisitos.md`.
-- **Arquitetura, estrutura de pastas e endpoints:** `documentacao.md`.
+- **Arquitetura, estrutura de pastas e endpoints:** `documentacao-tecnica.md`.
 - **Decisão de design:** modelos ORM anêmicos; serviços com regras e autorização; repositórios de persistência; API única com módulos internos.
 - **Ressalvas acadêmicas:** controle de leads solicitado pela Vorix Agência fica como melhoria futura.
